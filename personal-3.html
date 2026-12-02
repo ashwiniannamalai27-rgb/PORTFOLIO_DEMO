@@ -1,0 +1,925 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richard Benson. - Personal 3</title>
+
+  <!-- Google Fonts & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2382b440' d='M19.7 2.3C17.8.8 12.1 2.2 7.5 6.8 2.9 11.4 1.6 17.5 4.4 20.3c2.8 2.8 8.9 1.5 13.5-3.1 4.6-4.6 3.7-13.4 1.8-14.9zm-3.2 12.8c-3.1 3.1-7.3 4.3-9.3 2.3-1.4-1.4-1.1-4.1.6-6.9-.1 1.6.4 3.1 1.4 4.1 1.6 1.6 4.4 1.4 6.8-.5 1.9-1.5 3.1-4.2 3.1-6.5.6 2.3-.3 5.2-2.6 7.5z'/%3E%3C/svg%3E">
+
+  <!-- AOS Animation CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="personal-3.css" />
+</head>
+
+<body>
+
+  <!-- ENVATO TOP BAR -->
+  <header class="envato-topbar">
+    <a href="https://themeforest.net" class="envato-brand" target="_blank" rel="noopener">
+      <svg class="envato-leaf" viewBox="0 0 24 24" width="22" height="22" fill="#82b440" aria-hidden="true">
+        <path d="M19.7 2.3C17.8.8 12.1 2.2 7.5 6.8 2.9 11.4 1.6 17.5 4.4 20.3c2.8 2.8 8.9 1.5 13.5-3.1 4.6-4.6 3.7-13.4 1.8-14.9zm-3.2 12.8c-3.1 3.1-7.3 4.3-9.3 2.3-1.4-1.4-1.1-4.1.6-6.9-.1 1.6.4 3.1 1.4 4.1 1.6 1.6 4.4 1.4 6.8-.5 1.9-1.5 3.1-4.2 3.1-6.5.6 2.3-.3 5.2-2.6 7.5z"/>
+      </svg>
+
+      <span class="envato-text">
+        <strong>envato</strong>
+        <span>market</span>
+      </span>
+    </a>
+
+    <a href="#" class="btn-buy-now">Buy now</a>
+  </header>
+
+
+  <!-- RIGHT EDGE ACCENT -->
+  <div class="right-edge-bar" id="rightEdgeBar"></div>
+
+
+  <!-- SIDE DOT NAVIGATION -->
+  <nav class="side-dots-nav" aria-label="Section Navigation">
+
+    <a href="#home" class="dot-link active" data-target="home" title="Home">
+      <span>Home</span>
+    </a>
+
+    <a href="#about" class="dot-link" data-target="about" title="About">
+      <span>About</span>
+    </a>
+
+    <a href="#trailer" class="dot-link" data-target="trailer" title="Trailer">
+      <span>Trailer</span>
+    </a>
+
+    <a href="#experience" class="dot-link" data-target="experience" title="Experience">
+      <span>Experience</span>
+    </a>
+
+    <a href="#specialization" class="dot-link" data-target="specialization" title="Specialization">
+      <span>Specialization</span>
+    </a>
+
+    <a href="#projects" class="dot-link" data-target="projects" title="Projects">
+      <span>Projects</span>
+    </a>
+
+    <a href="#partners" class="dot-link" data-target="partners" title="Partners">
+      <span>Partners</span>
+    </a>
+
+    <a href="#news" class="dot-link" data-target="news" title="News">
+      <span>News</span>
+    </a>
+
+  </nav>
+
+
+  <!-- MAIN HEADER -->
+  <header class="header" id="mainHeader">
+
+    <div class="container header-inner">
+
+      <div class="header-left">
+
+        <a href="#home" class="logo">Richard<span>.</span></a>
+
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+
+      </div>
+
+      <div class="header-right">
+
+        <span class="header-phone">+7 325 653 23 37</span>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+    </div>
+
+  </header>
+
+
+  <!-- SLIDE-OUT NAVIGATION DRAWER -->
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <aside class="nav-drawer" id="navDrawer">
+
+    <button class="close-btn" id="closeMenu" aria-label="Close menu">
+      &times;
+    </button>
+
+    <nav class="drawer-links">
+      <a href="#home" class="drawer-link">Home</a>
+      <a href="#about" class="drawer-link">About</a>
+      <a href="#trailer" class="drawer-link">Trailer</a>
+      <a href="#experience" class="drawer-link">Experience</a>
+      <a href="#specialization" class="drawer-link">Specialization</a>
+      <a href="#projects" class="drawer-link">Projects</a>
+      <a href="#partners" class="drawer-link">Partners</a>
+      <a href="#news" class="drawer-link">News</a>
+    </nav>
+
+    <p class="drawer-copy">&copy; 2026 Richard. All Rights Reserved.</p>
+
+  </aside>
+
+
+  <!-- 1. HERO SECTION -->
+  <section id="home" class="page-section hero-section">
+
+    <div class="hero-bg"></div>
+
+    <div class="container hero-container">
+
+      <div class="hero-content" data-aos="fade-up" data-aos-duration="900">
+
+        <h1>
+          <span class="text-teal">Richard</span><br>
+          <span class="text-white">Benson.</span>
+        </h1>
+
+        <p class="hero-sub">
+          There are many variations of passages of Lorem Ipsum available,
+          but the majority have suffered alteration in some form
+        </p>
+
+        <button type="button" class="btn-primary" id="openTalkModal">
+          LET'S TALK
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- 2. ABOUT & SKILLS SECTION -->
+  <section id="about" class="page-section light-section">
+
+    <div class="container">
+
+      <div class="about-top-grid">
+
+        <div class="about-intro" data-aos="fade-right">
+
+          <span class="eyebrow-tag">
+            MY NAME IS RICHARD BANSON. I AM DESIGNER
+          </span>
+
+          <h2>7 Years of<br>experience</h2>
+
+          <p>
+            Contrary to popular belief, Lorem Ipsum is not simply random text.
+            It has roots in a piece of classical Latin literature from 45 BC,
+            making it over 2000 years old.
+          </p>
+
+          <div class="exp-counter">
+
+            <span class="big-seven">7</span>
+
+            <div class="exp-label">
+              <strong>Years</strong>
+              <span>of experience</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <div class="about-skills" data-aos="fade-left" data-aos-delay="150">
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>WEB DESIGN</span>
+              <span>90%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress" style="width: 90%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>MEDIA &amp; CONTENT</span>
+              <span>85%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress" style="width: 85%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>WEB DESIGN</span>
+              <span>80%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress" style="width: 80%;"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>PHOTOSHOP</span>
+              <span>95%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress" style="width: 95%;"></div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- 3. WATCH VIDEO / TRAILER SECTION -->
+  <section id="trailer" class="page-section video-banner-section">
+
+    <div class="video-banner-bg"></div>
+
+    <div class="container video-banner-content" data-aos="zoom-in">
+
+      <h2>Watch Video.</h2>
+
+      <p>
+        There are many variations of passages of Lorem Ipsum available,
+        but the majority have suffered alteration in some form
+      </p>
+
+      <button
+        type="button"
+        class="play-circle-btn"
+        id="openYoutubeModal"
+        aria-label="Play YouTube Video">
+
+        <i class="fas fa-play"></i>
+
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- 4. EDUCATION & EXPERIENCE SECTION -->
+  <section id="experience" class="page-section light-section">
+
+    <div class="container">
+
+      <div class="section-header-flex" data-aos="fade-up">
+
+        <h2>Education &amp; Experience.</h2>
+
+        <a href="#" class="btn-primary">DOWNLOAD CV</a>
+
+      </div>
+
+
+      <div class="timeline-list">
+
+        <div class="timeline-row" data-aos="fade-up" data-aos-delay="100">
+
+          <span class="year">2017-2020</span>
+
+          <div class="company">
+            <h3>FACEBOOK</h3>
+          </div>
+
+          <div class="role">
+            <h3>JUNIOR UX/UIX DESIGNER</h3>
+            <p>
+              On the other hand, we denounce with righteous indignation
+              and dislike men who are so beguiled and demoralized by the
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="timeline-row" data-aos="fade-up" data-aos-delay="200">
+
+          <span class="year">2012-2017</span>
+
+          <div class="company">
+            <h3>APPLE INC.</h3>
+          </div>
+
+          <div class="role">
+            <h3>SENIOR PRODUCT DESIGNER</h3>
+            <p>
+              On the other hand, we denounce with righteous indignation
+              and dislike men who are so beguiled and demoralized by the
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="timeline-row" data-aos="fade-up" data-aos-delay="300">
+
+          <span class="year">2006-2012</span>
+
+          <div class="company">
+            <h3>TWITTER</h3>
+          </div>
+
+          <div class="role">
+            <h3>ART DIRECTOR DESIGNER</h3>
+            <p>
+              On the other hand, we denounce with righteous indignation
+              and dislike men who are so beguiled and demoralized by the
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- 5. MY SPECIALIZATION SECTION -->
+  <section id="specialization" class="page-section bg-soft">
+
+    <div class="container">
+
+      <div class="section-header-center" data-aos="fade-up">
+
+        <h2>My Specialization.</h2>
+
+        <p>
+          Focused digital product craft across cloud interfaces,
+          responsive web architecture, and semantic front-end systems.
+        </p>
+
+      </div>
+
+
+      <div class="spec-grid">
+
+        <!-- SAAS -->
+        <div class="spec-card" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="spec-icon">
+
+            <svg width="54" height="54" viewBox="0 0 64 64" fill="none">
+              <polygon points="34,6 12,30 32,30 22,38 52,38 30,58 36,38 18,38 34,22" fill="#179f81"/>
+            </svg>
+
+          </div>
+
+          <h3>SAAS</h3>
+
+          <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry. Lorem Ipsum has been the industry's
+          </p>
+
+        </div>
+
+
+        <!-- WEB DESIGN -->
+        <div class="spec-card" data-aos="fade-up" data-aos-delay="200">
+
+          <div class="spec-icon">
+
+            <svg width="54" height="54" viewBox="0 0 64 64" fill="none">
+              <path d="M48 24H33V33H43C41.5 40 36 44 29 44C20.5 44 14 37.5 14 29C14 20.5 20.5 14 29 14C33.5 14 37.5 15.8 40.3 18.8L47.2 12.2C42.6 7.4 36.2 4.5 29 4.5C15.5 4.5 4.5 15.5 4.5 29C4.5 42.5 15.5 53.5 29 53.5C43.5 53.5 53 43.2 53 29.5C53 27.5 52.8 25.7 52.4 24H48Z" fill="#179f81"/>
+            </svg>
+
+          </div>
+
+          <h3>WEB DESIGN</h3>
+
+          <p>
+            There are many variations of passages of Lorem Ipsum available,
+            but the majority have suffered alteration in some form
+          </p>
+
+        </div>
+
+
+        <!-- HTML5 -->
+        <div class="spec-card" data-aos="fade-up" data-aos-delay="300">
+
+          <div class="spec-icon">
+
+            <svg width="54" height="54" viewBox="0 0 64 64" fill="none">
+              <path d="M32 10C18.7 10 9 19.6 9 32.5C9 45.4 18.7 54 32.5 54C41.2 54 48.2 50.2 52 44L43.5 38.8C41 42.6 37.2 44.8 32.5 44.8C25.2 44.8 20.2 40.5 19.4 34.5H53.5C53.8 33.1 54 31.5 54 29.8C54 18.2 44.8 10 32 10ZM19.6 26.8C20.8 21.4 25.6 18.2 31.8 18.2C38.1 18.2 42.6 21.4 43.6 26.8H19.6Z" fill="#179f81"/>
+            </svg>
+
+          </div>
+
+          <h3>HTML5</h3>
+
+          <p>
+            On the other hand, we denounce with righteous indignation
+            and dislike men who are so beguiled and demoralized by the
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- 6. LATEST PROJECTS SECTION -->
+  <section id="projects" class="page-section light-section">
+
+    <div class="container">
+
+      <div class="section-header-flex" data-aos="fade-up">
+
+        <h2>Latest Projects.</h2>
+
+        <div class="slider-controls">
+
+          <button id="prevProj" class="circle-btn" aria-label="Previous project">
+            &lsaquo;
+          </button>
+
+          <button id="nextProj" class="circle-btn" aria-label="Next project">
+            &rsaquo;
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <div class="projects-grid" id="projectsTrack" data-aos="fade-up" data-aos-delay="150">
+
+        <!-- PROJECT 1 -->
+        <div class="project-card"
+             data-title="Unero"
+             data-category="Illustration"
+             data-client="Unero Creative Studio"
+             data-completion="February 2026"
+             data-type="Illustration & Editorial"
+             data-authors="Richard Benson, Elena Rostova"
+             data-budget="₹2,40,000 ($2,800)"
+             data-image="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=80"
+             data-desc="Minimalist visual storytelling and bespoke illustration series created for Unero's annual digital showcase.">
+
+          <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=700&q=80" alt="Unero" />
+
+          <div class="project-overlay">
+            <h3>Unero</h3>
+            <span>Illustration</span>
+          </div>
+
+        </div>
+
+
+        <!-- PROJECT 2 -->
+        <div class="project-card"
+             data-title="Guino"
+             data-category="Branding"
+             data-client="Guino Lifestyle Co."
+             data-completion="January 2026"
+             data-type="Brand Identity"
+             data-authors="Richard Benson, Marcus Vance"
+             data-budget="₹3,80,000 ($4,500)"
+             data-image="https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=1000&q=80"
+             data-desc="Complete visual identity, monochrome packaging guidelines, and digital storefront direction for Guino.">
+
+          <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=700&q=80" alt="Guino" />
+
+          <div class="project-overlay">
+            <h3>Guino</h3>
+            <span>Branding</span>
+          </div>
+
+        </div>
+
+
+        <!-- PROJECT 3 -->
+        <div class="project-card"
+             data-title="Neuro"
+             data-category="Branding"
+             data-client="Neuro AI Labs"
+             data-completion="December 2025"
+             data-type="SaaS Branding & UI"
+             data-authors="Richard Benson, David Chen"
+             data-budget="₹5,20,000 ($6,200)"
+             data-image="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1000&q=80"
+             data-desc="End-to-end brand architecture and product design system engineered for Neuro's AI analytics suite.">
+
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=700&q=80" alt="Neuro" />
+
+          <div class="project-overlay">
+            <h3>Neuro</h3>
+            <span>Branding</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- 7. BEST PARTNERS SECTION -->
+  <section id="partners" class="page-section bg-soft">
+
+    <div class="container">
+
+      <div class="section-header-center" data-aos="fade-up">
+
+        <h2>Best Partners.</h2>
+
+        <p>
+          Trusted by cultural institutions, hospitality groups,
+          and creative enterprises worldwide.
+        </p>
+
+      </div>
+
+
+      <div class="partners-grid" data-aos="fade-up" data-aos-delay="150">
+
+        <!-- GOLDEN GOLDEN -->
+        <div class="partner-item">
+
+          <div class="logo-golden">
+            <span class="g-left">GOLDEN</span>
+            <span class="g-right">GOLDEN</span>
+          </div>
+
+        </div>
+
+
+        <!-- RJ RON JONES -->
+        <div class="partner-item">
+
+          <div class="logo-rj">
+            <div class="rj-box">RJ</div>
+            <span class="rj-text">RON JONES</span>
+          </div>
+
+        </div>
+
+
+        <!-- BLB BADISCHE LANDESBIBLIOTHEK -->
+        <div class="partner-item">
+
+          <div class="logo-blb">
+
+            <svg width="56" height="56" viewBox="0 0 60 60">
+              <path d="M5,5 H30 A25,25 0 0,1 55,30 A25,25 0 0,1 30,55 A25,25 0 0,1 5,30 Z" fill="#9a9a9a"/>
+              <text x="29" y="36" text-anchor="middle" fill="#f7f7f7" font-family="Montserrat, sans-serif" font-weight="700" font-size="16">BLB</text>
+            </svg>
+
+            <div class="blb-text">
+              <span>BADISCHE</span>
+              <span>LANDES-</span>
+              <span>BIBLIOTHEK</span>
+            </div>
+
+          </div>
+
+        </div>
+
+
+        <!-- CHRISTOPHER WILLIS -->
+        <div class="partner-item">
+
+          <div class="logo-cw">
+
+            <svg width="68" height="42" viewBox="0 0 80 50">
+              <path d="M 28 12 A 14 14 0 1 0 40 26 L 40 16 M 40 26 A 14 14 0 1 0 52 12" fill="none" stroke="#9a9a9a" stroke-width="8" stroke-linecap="round"/>
+            </svg>
+
+            <span class="cw-text">christopher willis</span>
+
+          </div>
+
+        </div>
+
+
+        <!-- SERENITY HOTEL -->
+        <div class="partner-item">
+
+          <div class="logo-serenity">
+
+            <svg width="48" height="32" viewBox="0 0 60 40">
+              <polygon points="30,4 38,12 30,20 22,12" fill="#bebebe"/>
+              <polygon points="20,14 28,22 20,30 12,22" fill="#b0b0b0"/>
+              <polygon points="40,14 48,22 40,30 32,22" fill="#c8c8c8"/>
+              <polygon points="30,22 36,28 30,34 24,28" fill="#b8b8b8"/>
+            </svg>
+
+            <span class="serenity-title">SERENITY</span>
+            <span class="serenity-sub">HOTEL</span>
+
+          </div>
+
+        </div>
+
+
+        <!-- ARTCHIVE CRAFTS GALLERY -->
+        <div class="partner-item">
+
+          <div class="logo-artchive">
+            <span class="artchive-title">ARTCHIVE</span>
+            <span class="artchive-sub">CRAFTS GALLERY</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- 8. LAST NEWS SECTION -->
+  <section id="news" class="page-section light-section">
+
+    <div class="container">
+
+      <div class="section-header-flex" data-aos="fade-up">
+        <h2>Last News.</h2>
+      </div>
+
+
+      <div class="news-grid">
+
+        <!-- NEWS 1 -->
+        <article class="news-card" data-aos="fade-up" data-aos-delay="100">
+
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=80" alt="How to work from home" />
+
+          <span class="news-date">12.03.2020</span>
+
+          <h3><a href="#">How to work from home</a></h3>
+
+          <p>On the other hand, we denounce with righteous...</p>
+
+        </article>
+
+
+        <!-- NEWS 2 -->
+        <article class="news-card" data-aos="fade-up" data-aos-delay="200">
+
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80" alt="Welcome to my page!" />
+
+          <span class="news-date">12.03.2020</span>
+
+          <h3><a href="#">Welcome to my page!</a></h3>
+
+          <p>There are many variations of passages of Lorem Ipsum the...</p>
+
+        </article>
+
+
+        <!-- NEWS 3 -->
+        <article class="news-card" data-aos="fade-up" data-aos-delay="300">
+
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Business" />
+
+          <span class="news-date">12.03.2020</span>
+
+          <h3><a href="#">Business</a></h3>
+
+          <p>On the other hand, we denounce with righteous...</p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MODAL 1: YOUTUBE VIDEO LIGHTBOX -->
+  <div class="modal-backdrop" id="youtubeModal">
+
+    <div class="youtube-modal-box">
+
+      <!-- CROSS BUTTON -->
+      <button
+        type="button"
+        class="modal-close-light"
+        id="closeYoutubeModal"
+        aria-label="Close video">
+        &times;
+      </button>
+
+      <!-- YOUTUBE VIDEO -->
+      <div class="youtube-iframe-wrap">
+
+        <iframe
+          id="youtubePlayer"
+          data-src="https://www.youtube.com/embed/XrR0MPShJIc?autoplay=1&rel=0"
+          src=""
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- MODAL 2: LET'S TALK INQUIRY MODAL -->
+  <div class="modal-backdrop" id="talkModal">
+
+    <div class="white-modal-box">
+
+      <button
+        type="button"
+        class="modal-close-dark"
+        id="closeTalkModal"
+        aria-label="Close">
+        &times;
+      </button>
+
+      <h2 class="modal-title">Let's talk.</h2>
+
+      <p class="modal-sub">
+        Tell me about your project, timeline, and goals.
+        I'll reply within 24 hours.
+      </p>
+
+
+      <form id="letsTalkForm" class="talk-form">
+
+        <div class="form-row-2">
+
+          <div class="form-group">
+            <label for="senderName">YOUR NAME *</label>
+            <input type="text" id="senderName" placeholder="John Doe" required />
+          </div>
+
+          <div class="form-group">
+            <label for="senderEmail">YOUR EMAIL *</label>
+            <input type="email" id="senderEmail" placeholder="john@example.com" required />
+          </div>
+
+        </div>
+
+
+        <div class="form-row-2">
+
+          <div class="form-group">
+            <label for="senderService">SPECIALIZATION</label>
+
+            <select id="senderService">
+              <option value="SAAS Design">SAAS Design</option>
+              <option value="Web Design">Web Design</option>
+              <option value="HTML5 Development">HTML5 Development</option>
+              <option value="Branding">Branding</option>
+            </select>
+          </div>
+
+
+          <div class="form-group">
+            <label for="senderBudget">ESTIMATED BUDGET</label>
+            <input type="text" id="senderBudget" placeholder="e.g. ₹2,50,000 or $3,000" />
+          </div>
+
+        </div>
+
+
+        <div class="form-group">
+          <label for="senderMessage">PROJECT DETAILS *</label>
+
+          <textarea
+            id="senderMessage"
+            rows="4"
+            placeholder="Describe your requirements..."
+            required></textarea>
+        </div>
+
+
+        <button type="submit" class="btn-primary">
+          SEND MESSAGE
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+
+  <!-- MODAL 3: PROJECT CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="projectModal">
+
+    <div class="white-modal-box">
+
+      <button
+        type="button"
+        class="modal-close-dark"
+        id="closeProjectModal"
+        aria-label="Close">
+        &times;
+      </button>
+
+      <span class="modal-cat" id="modalProjCat">ILLUSTRATION</span>
+
+      <h2 class="modal-title" id="modalProjTitle">Unero</h2>
+
+      <p class="modal-sub" id="modalProjDesc">Description</p>
+
+
+      <div class="project-meta-grid">
+
+        <div>
+          <span class="meta-lbl">CLIENTS</span>
+          <strong id="modalProjClient">-</strong>
+        </div>
+
+        <div>
+          <span class="meta-lbl">COMPLETION</span>
+          <strong id="modalProjCompletion">-</strong>
+        </div>
+
+        <div>
+          <span class="meta-lbl">PROJECT TYPE</span>
+          <strong id="modalProjType">-</strong>
+        </div>
+
+        <div>
+          <span class="meta-lbl">AUTHORS</span>
+          <strong id="modalProjAuthors">-</strong>
+        </div>
+
+        <div>
+          <span class="meta-lbl">BUDGET</span>
+          <strong id="modalProjBudget">-</strong>
+        </div>
+
+      </div>
+
+
+      <img
+        id="modalProjImg"
+        class="modal-cover-img"
+        src=""
+        alt="Project Preview" />
+
+    </div>
+
+  </div>
+
+
+  <!-- AOS ANIMATION JS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+      offset: 100
+    });
+  </script>
+
+  <!-- CUSTOM JAVASCRIPT -->
+  <script src="personal-3.js"></script>
+
+</body>
+</html>

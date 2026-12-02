@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richard Benson. - Personal 2</title>
+
+  <!-- Google Fonts & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2382b440' d='M19.7 2.3C17.8.8 12.1 2.2 7.5 6.8 2.9 11.4 1.6 17.5 4.4 20.3c2.8 2.8 8.9 1.5 13.5-3.1 4.6-4.6 3.7-13.4 1.8-14.9zm-3.2 12.8c-3.1 3.1-7.3 4.3-9.3 2.3-1.4-1.4-1.1-4.1.6-6.9-.1 1.6.4 3.1 1.4 4.1 1.6 1.6 4.4 1.4 6.8-.5 1.9-1.5 3.1-4.2 3.1-6.5.6 2.3-.3 5.2-2.6 7.5z'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2382b440' d='M19.7 2.3C17.8.8 12.1 2.2 7.5 6.8 2.9 11.4 1.6 17.5 4.4 20.3c2.8 2.8 8.9 1.5 13.5-3.1 4.6-4.6 3.7-13.4 1.8-14.9zm-3.2 12.8c-3.1 3.1-7.3 4.3-9.3 2.3-1.4-1.4-1.1-4.1.6-6.9-.1 1.6.4 3.1 1.4 4.1 1.6 1.6 4.4 1.4 6.8-.5 1.9-1.5 3.1-4.2 3.1-6.5.6 2.3-.3 5.2-2.6 7.5z'/%3E%3C/svg%3E">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <link rel="stylesheet" href="personal-2.css" />
+</head>
+<body>
+
+  <!-- Header -->
+   <header class="envato-topbar">
+    <a href="https://themeforest.net" class="envato-brand" target="_blank" rel="noopener">
+      <!-- Envato Leaf Symbol SVG -->
+      <svg class="envato-leaf" viewBox="0 0 24 24" width="22" height="22" fill="#82b440" aria-hidden="true">
+        <path d="M19.7 2.3C17.8.8 12.1 2.2 7.5 6.8 2.9 11.4 1.6 17.5 4.4 20.3c2.8 2.8 8.9 1.5 13.5-3.1 4.6-4.6 3.7-13.4 1.8-14.9zm-3.2 12.8c-3.1 3.1-7.3 4.3-9.3 2.3-1.4-1.4-1.1-4.1.6-6.9-.1 1.6.4 3.1 1.4 4.1 1.6 1.6 4.4 1.4 6.8-.5 1.9-1.5 3.1-4.2 3.1-6.5.6 2.3-.3 5.2-2.6 7.5z"/>
+      </svg>
+      <span class="envato-text"><strong>envato</strong><span>market</span></span>
+    </a>
+
+    <a href="#" class="btn-buy-now">Buy now</a>
+  </header>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="#home" class="logo">Richard<span>.</span></a>
+        <nav class="main-navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#testimonials">Testimonial</a>
+    <a href="#news">News</a>
+</nav>
+
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Slide-out Navigation Drawer -->
+  <div class="nav-overlay" id="navOverlay"></div>
+  <aside class="nav-drawer" id="navDrawer">
+    <button class="close-btn" id="closeMenu" aria-label="Close menu">&times;</button>
+    <nav class="drawer-links">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#testimonials" class="nav-link">Testimonials</a>
+    </nav>
+    <p class="drawer-copy">&copy; 2026 Richard. All Rights Reserved.</p>
+  </aside>
+
+  <!-- Hero Section (Exact Richard Benson. Layout) -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content" data-aos="fade-right" data-aos-duration="900">
+        <h1>
+          Richard<br>
+          <span class="name-block">Benson.</span>
+        </h1>
+        <p class="hero-sub">
+          There are many variations of passages of Lorem Ipsum available, 
+          but the majority have suffered alteration in some form
+        </p>
+        <button type="button" class="play-btn" id="playVideoBtn" aria-label="Play Showreel Video">
+          <i class="fas fa-play"></i>
+        </button>
+      </div>
+
+      <div class="hero-visual" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="150">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80" alt="Richard Benson" />
+      </div>
+    </div>
+  </section>
+   <!-- Just Trust Me Section (Centered with Mint-Teal Icons) -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header-center" data-aos="fade-up">
+        <h2>Just trust me.</h2>
+        <p>On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized b</p>
+      </div>
+
+      <div class="services-grid-centered">
+        <!-- 1. SAAS -->
+        <div class="service-card-center" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon">
+            <svg width="54" height="54" viewBox="0 0 64 64" fill="none">
+              <polygon points="34,6 12,30 32,30 22,38 52,38 30,58 36,38 18,38 34,22" fill="#179f81"/>
+            </svg>
+          </div>
+          <h3>SAAS</h3>
+          <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's</p>
+        </div>
+
+        <!-- 2. WEB DESIGN -->
+        <div class="service-card-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon">
+            <svg width="54" height="54" viewBox="0 0 64 64" fill="none">
+              <path d="M48 24H33V33H43C41.5 40 36 44 29 44C20.5 44 14 37.5 14 29C14 20.5 20.5 14 29 14C33.5 14 37.5 15.8 40.3 18.8L47.2 12.2C42.6 7.4 36.2 4.5 29 4.5C15.5 4.5 4.5 15.5 4.5 29C4.5 42.5 15.5 53.5 29 53.5C43.5 53.5 53 43.2 53 29.5C53 27.5 52.8 25.7 52.4 24H48Z" fill="#179f81"/>
+            </svg>
+          </div>
+          <h3>WEB DESIGN</h3>
+          <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form</p>
+        </div>
+
+        <!-- 3. HTML5 -->
+        <div class="service-card-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-icon">
+            <svg width="54" height="54" viewBox="0 0 64 64" fill="none">
+              <path d="M32 10C18.7 10 9 19.6 9 32.5C9 45.4 18.7 54 32.5 54C41.2 54 48.2 50.2 52 44L43.5 38.8C41 42.6 37.2 44.8 32.5 44.8C25.2 44.8 20.2 40.5 19.4 34.5H53.5C53.8 33.1 54 31.5 54 29.8C54 18.2 44.8 10 32 10ZM19.6 26.8C20.8 21.4 25.6 18.2 31.8 18.2C38.1 18.2 42.6 21.4 43.6 26.8H19.6Z" fill="#179f81"/>
+            </svg>
+          </div>
+          <h3>HTML5</h3>
+          <p>On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo on Left + Stacked Skills & FaQ on Right -->
+  <section class="skills-faq-split-section">
+    <div class="split-photo-layout">
+      <!-- Left Full-Height Photo -->
+      <div class="split-left-photo" data-aos="fade-right">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=80" alt="Richard Benson Portrait" />
+      </div>
+
+      <!-- Right Stacked Skills + FaQ -->
+      <div class="split-right-content" data-aos="fade-left" data-aos-delay="150">
+        <!-- Top Block: Skills -->
+        <div class="skills-block">
+          <h2 class="sub-heading">Skills.</h2>
+          <div class="skills-bars">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>WEB DESIGN</span>
+                <span>90%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" style="width: 90%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>PHOTOSHOP</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" style="width: 85%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>MEDIA &amp; CONTENT</span>
+                <span>75%</span>
+              </div>
+              <div class="progress-bar">
+                <div class="progress" style="width: 75%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Block: FaQ -->
+        <div class="faq-block">
+          <h2 class="sub-heading">FaQ.</h2>
+          <div class="faq-list">
+            <div class="faq-item active">
+              <button class="faq-question" type="button">
+                <span>HOW I WORK?</span>
+                <span class="faq-icon"><i class="fas fa-minus"></i></span>
+              </button>
+              <div class="faq-answer">
+                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                <span>CLIENTS LOVE US</span>
+                <span class="faq-icon"><i class="fas fa-plus"></i></span>
+              </button>
+              <div class="faq-answer">
+                <p>There are many variations of passages of Lorem Ipsum available, majority have suffered alteration in some. Lorem Ipsum is simply dummy text of the printing</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+             
+              
+ 
+           
+
+  <!-- My Experience Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-top-flex" data-aos="fade-up">
+        <h2>My Experience.</h2>
+        <a href="#" class="btn-primary">DOWNLOAD CV</a>
+      </div>
+
+      <div class="timeline-list">
+        <div class="timeline-row" data-aos="fade-up" data-aos-delay="100">
+          <span class="year">2017-2020</span>
+          <div class="company"><h3>FACEBOOK</h3></div>
+          <div class="role">
+            <h3>JUNIOR UX/UIX DESIGNER</h3>
+            <p>On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the</p>
+          </div>
+        </div>
+
+        <div class="timeline-row" data-aos="fade-up" data-aos-delay="200">
+          <span class="year">2012-2017</span>
+          <div class="company"><h3>APPLE INC.</h3></div>
+          <div class="role">
+            <h3>SENIOR PRODUCT DESIGNER</h3>
+            <p>On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the</p>
+          </div>
+        </div>
+
+        <div class="timeline-row" data-aos="fade-up" data-aos-delay="300">
+          <span class="year">2006-2012</span>
+          <div class="company"><h3>TWITTER</h3></div>
+          <div class="role">
+            <h3>ART DIRECTOR DESIGNER</h3>
+            <p>On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" class="section bg-light">
+    <div class="container">
+      <div class="section-top-flex" data-aos="fade-up">
+        <h2>Featured projects</h2>
+        <div class="slider-controls">
+          <button id="prevProj" class="circle-btn" aria-label="Previous project">&lsaquo;</button>
+          <button id="nextProj" class="circle-btn" aria-label="Next project">&rsaquo;</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsTrack" data-aos="fade-up" data-aos-delay="150">
+        <div class="project-card"
+             data-title="Unero"
+             data-category="Illustration"
+             data-client="Unero Studio"
+             data-completion="February 2026"
+             data-type="Illustration & Editorial"
+             data-authors="Richard Benson, Elena Rostova"
+             data-budget="₹2,40,000 ($2,800)"
+             data-image="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=80"
+             data-desc="Minimalist visual storytelling and bespoke illustration assets crafted for Unero's digital campaign.">
+          <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=700&q=80" alt="Unero" />
+          <div class="project-overlay">
+            <h3>Unero</h3>
+            <span>Illustration</span>
+          </div>
+        </div>
+
+        <div class="project-card"
+             data-title="Guino"
+             data-category="Branding"
+             data-client="Guino Co."
+             data-completion="January 2026"
+             data-type="Brand Identity"
+             data-authors="Richard Benson, Marcus Vance"
+             data-budget="₹3,80,000 ($4,500)"
+             data-image="https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=1000&q=80"
+             data-desc="Complete visual identity, packaging guidelines, and monochrome editorial art direction for Guino.">
+          <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?auto=format&fit=crop&w=700&q=80" alt="Guino" />
+          <div class="project-overlay">
+            <h3>Guino</h3>
+            <span>Branding</span>
+          </div>
+        </div>
+
+        <div class="project-card"
+             data-title="Neuro"
+             data-category="Branding"
+             data-client="Neuro AI"
+             data-completion="December 2025"
+             data-type="Product Branding & UI"
+             data-authors="Richard Benson, David Chen"
+             data-budget="₹5,20,000 ($6,200)"
+             data-image="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1000&q=80"
+             data-desc="End-to-end brand architecture and product interface system for Neuro's analytics suite.">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=700&q=80" alt="Neuro" />
+          <div class="project-overlay">
+            <h3>Neuro</h3>
+            <span>Branding</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Last News -->
+  <section id="news" class="section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <h2>Last News.</h2>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=80" alt="Work from home" />
+          <span class="news-date">12.03.2020</span>
+          <h3><a href="#">How to work from home</a></h3>
+          <p>On the other hand, we denounce with righteous...</p>
+        </article>
+        <article class="news-card" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80" alt="Welcome" />
+          <span class="news-date">12.03.2020</span>
+          <h3><a href="#">Welcome to my page!</a></h3>
+          <p>There are many variations of passages of Lorem Ipsum the...</p>
+        </article>
+        <article class="news-card" data-aos="fade-up" data-aos-delay="300">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Business" />
+          <span class="news-date">12.03.2020</span>
+          <h3><a href="#">Business</a></h3>
+          <p>On the other hand, we denounce with righteous...</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients Talking About Me -->
+  <section id="testimonials" class="section bg-light">
+    <div class="container">
+      <div class="section-top-flex" data-aos="fade-up">
+        <h2>Clients talking about me.</h2>
+        <div class="slider-controls">
+          <button id="prevReview" class="circle-btn" aria-label="Previous reviews">&lsaquo;</button>
+          <button id="nextReview" class="circle-btn" aria-label="Next reviews">&rsaquo;</button>
+        </div>
+      </div>
+
+      <div class="testimonials-grid" id="reviewsTrack" data-aos="fade-up" data-aos-delay="150">
+        <div class="testimonial-card">
+          <span class="quote-mark">&ldquo;</span>
+          <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+          <div class="author"><strong>Paul</strong> - CEO of Appler</div>
+        </div>
+        <div class="testimonial-card">
+          <span class="quote-mark">&ldquo;</span>
+          <p>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual teachings of the great explorer</p>
+          <div class="author"><strong>Richard</strong> - Adobe sales manager</div>
+        </div>
+        <div class="testimonial-card hidden-review">
+          <span class="quote-mark">&ldquo;</span>
+          <p>Working with Richard transformed our SaaS onboarding flow. His eye for typography, clean spacing, and conversion-focused hierarchy doubled our signups within weeks.</p>
+          <div class="author"><strong>Ananya Sharma</strong> - Head of Product at FinStack</div>
+        </div>
+        <div class="testimonial-card hidden-review">
+          <span class="quote-mark">&ldquo;</span>
+          <p>Rarely do you find a designer who understands both brand storytelling and clean front-end implementation. Every milestone was delivered ahead of schedule.</p>
+          <div class="author"><strong>Daniel Mercer</strong> - Founder at Guino Studio</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Let's Talk CTA Banner -->
+  <section class="cta-banner" data-aos="fade-up">
+    <div class="container cta-flex">
+      <div>
+        <h2>Let's talk.</h2>
+        <p>On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized b</p>
+      </div>
+      <button type="button" class="btn-primary" id="openTalkModal">LET'S TALK</button>
+    </div>
+  </section>
+
+  <!-- Dark Charcoal Footer -->
+  <footer id="contact" class="footer-dark">
+    <div class="container footer-main">
+      <div class="footer-grid-2x2">
+        <div class="footer-block" >
+          <h4>PHONE:</h4>
+          <p>+72323156466:</p>
+        </div>
+        <div class="footer-block" data-aos="" data-aos-delay="">
+          <h4>EMAIL:</h4>
+          <p>Richard@example.com</p>
+        </div>
+        <div class="footer-block" data-aos="" data-aos-delay="">
+          <h4>FOLLOW ME:</h4>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="footer-block" data-aos="" data-aos-delay="">
+          <h4>SUBSCRIBE:</h4>
+          <form class="subscribe-pill-form" id="subscribeForm">
+            <input type="email" placeholder="Email" required />
+            <button type="submit">GO</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-copyright-bar">
+      <div class="container">
+        <p>&copy; Copyright 2026 Richard. All Rights Reserved</p>
+      </div>
+    </div>
+    <div class="footer-green-strip"></div>
+  </footer>
+
+  <!-- 1. Playable Video Lightbox Modal -->
+ 
+<!-- 1. YouTube Video Lightbox Modal -->
+<div class="video-modal-overlay" id="videoModal">
+  <div class="video-modal-container">
+
+    <!-- Cross Button -->
+    <button
+      type="button"
+      class="video-close-btn"
+      id="closeVideoModal"
+      aria-label="Close Video">
+      &times;
+    </button>
+
+    <!-- YouTube Video -->
+    <div class="video-wrapper">
+      <iframe
+        id="youtubePlayer"
+        data-src="https://www.youtube.com/embed/XrR0MPShJIc?autoplay=1&rel=0"
+        src=""
+        title="Richard Benson Showreel"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+  </div>
+</div>
+
+  <!-- 2. Project Case Study Modal -->
+  <div class="custom-modal-overlay" id="projectModal">
+    <div class="custom-modal-box">
+      <button type="button" class="modal-close-btn" id="closeProjectModal" aria-label="Close">&times;</button>
+      <span class="modal-category" id="modalProjCategory">ILLUSTRATION</span>
+      <h2 class="modal-title" id="modalProjTitle">Unero</h2>
+      <p class="modal-subtitle" id="modalProjDesc">Project description.</p>
+
+      <div class="project-meta-grid">
+        <div class="meta-item"><span class="meta-label">CLIENTS</span><strong class="meta-value" id="modalProjClient">-</strong></div>
+        <div class="meta-item"><span class="meta-label">COMPLETION</span><strong class="meta-value" id="modalProjCompletion">-</strong></div>
+        <div class="meta-item"><span class="meta-label">PROJECT TYPE</span><strong class="meta-value" id="modalProjType">-</strong></div>
+        <div class="meta-item"><span class="meta-label">AUTHORS</span><strong class="meta-value" id="modalProjAuthors">-</strong></div>
+        <div class="meta-item"><span class="meta-label">BUDGET</span><strong class="meta-value" id="modalProjBudget">-</strong></div>
+      </div>
+
+      <div class="modal-project-image">
+        <img id="modalProjImg" src="" alt="Project Preview" />
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Let's Talk Popup Modal -->
+  <div class="custom-modal-overlay" id="talkModal">
+    <div class="custom-modal-box">
+      <button type="button" class="modal-close-btn" id="closeTalkModal" aria-label="Close">&times;</button>
+      <h2 class="modal-title">Let's talk</h2>
+      <p class="modal-subtitle">Have a project in mind? Fill out the details below and I will get back to you shortly.</p>
+
+      <form id="letsTalkForm" class="modal-form">
+        <div class="form-row-two">
+          <div class="form-group">
+            <label for="clientName">YOUR NAME *</label>
+            <input type="text" id="clientName" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="clientEmail">YOUR EMAIL *</label>
+            <input type="email" id="clientEmail" placeholder="john@example.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="projectMessage">PROJECT DETAILS *</label>
+          <textarea id="projectMessage" rows="4" placeholder="Tell me about your timeline, goals, and budget..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary modal-submit-btn">SEND MESSAGE</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- AOS JS + Custom Script -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="personal-2.js"></script>
+</body>
+</html>
